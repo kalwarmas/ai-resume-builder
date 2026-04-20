@@ -1,0 +1,113 @@
+@media print {
+  @page {
+    margin: 15mm 10mm; /* Top/Bottom 15mm, Left/Right 10mm */
+    size: A4;
+  }
+
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: white;
+  }
+
+  .resume-preview {
+    box-shadow: none;
+    width: 100% !important;
+    min-height: auto; /* Allow content to grow naturally */
+    margin: 0 !important;
+    padding: 0 !important; /* Let @page handle margins */
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .resume-section {
+    break-inside: avoid;
+    margin-bottom: 12px;
+  }
+}
+
+.resume-preview {
+  font-family: 'Times New Roman', Times, serif;
+  color: #000;
+  line-height: 1.35;
+  width: 210mm;
+  min-height: 297mm;
+  background: white;
+  padding: 20mm;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.resume-header {
+  text-align: center;
+  border-bottom: 1.5px solid #000;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+.resume-name {
+  font-size: 22pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  letter-spacing: 0.5px;
+}
+
+.resume-contact {
+  font-size: 10pt;
+}
+
+.section-header {
+  font-size: 11pt;
+  font-weight: bold;
+  text-transform: uppercase;
+  border-bottom: 1px solid #000;
+  margin-top: 12px;
+  margin-bottom: 8px;
+  padding-bottom: 2px;
+}
+
+.resume-content {
+  font-size: 10.5pt;
+  text-align: justify;
+}
+
+.experience-item {
+  margin-bottom: 10px;
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 10.5pt;
+}
+
+.job-subheader {
+  display: flex;
+  justify-content: space-between;
+  font-style: italic;
+  font-size: 10.5pt;
+  margin-bottom: 2px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: disc;
+}
+
+li {
+  margin-bottom: 2px;
+  padding-left: 2px;
+}
+
+/* Specific tweaks for grid in skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* Two columns like the image seems to imply for strengths */
+  gap: 0 20px;
+}
